@@ -1,2 +1,2 @@
 # customer-segmentation-churn
-RFM segmentation and churn prediction on online retial data (SQL, Python, Powen BI)
+RFM segmentation and churn prediction on online retial data (SQL, Python, Power BI)
